@@ -89,6 +89,28 @@ too selected a sample to justify a quota. Published small fonts are not targets.
 Use the user's final-size typography requirements in
 [visual standards](../../biomed-shared/visual-standards.md).
 
+An [expanded inventory](main-figure-panel-counts.csv) covers every numbered main
+figure in these four papers, 39 further Nature articles and nine selected Cell
+and Science tumour immune or spatial atlas studies. The Nature set uses an
+existing 40-article archive, excluding one retracted article. Counts use publisher
+caption labels, with artwork checks for absent labels or captions. The nine atlas
+papers were checked against the PDF artwork and legends. Internal facets share
+their enclosing letter. Ten unlettered figures are retained in the inventory.
+
+| Sample | Papers | All main figures | Lettered figures | Median letters (quartiles) | Range among lettered figures |
+|---|---:|---:|---:|---|---|
+| Original four | 4 | 18 | 18 | 7 (6–11) | 4–14 |
+| Added Nature articles | 39 | 184 | 174 | 6 (4–9) | 2–18 |
+| Added tumour atlas studies | 9 | 59 | 59 | 7 (6–9.5) | 3–17 |
+| Combined | 52 | 261 | 251 | 7 (4–9) | 2–18 |
+
+Each figure receives equal weight. In the nine atlas studies, 6 of 59 figures
+had three or four letters and 15 had at least ten. The pan-cancer TLS atlas
+(10.1126/science.adz2742) illustrates the difference within one study. Figure 3
+uses three letters for expression heatmaps, multiplex imaging and spatial maps.
+Figure 5 uses seventeen for comparisons across three tumour cohorts. Use the
+relevant figure's evidence groups when planning a new atlas figure.
+
 ## Measure what the source supports
 
 Use the definitions in [layout review](layout-review.md). Separate white-pixel
