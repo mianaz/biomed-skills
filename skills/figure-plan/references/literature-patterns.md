@@ -38,7 +38,9 @@ Across 500 independent quantitative panels curated from 49 *Cell* (156), *Nature
 65% of quantitative panels (136 matrices/dot-plots, 53 distributions, 45 group
 comparisons, 41 enrichment views, 39 compositions, 32 embeddings, 32 time-courses,
 19 hierarchies, 17 genomic tracks, 16 networks). Use these recurring panel-pairing
-and aspect-ratio priors when allocating space in `figure-plan`:
+and aspect-ratio priors when allocating space in `figure-plan`. Each example
+describes an evidence group within a figure. Additional groups can occupy
+additional rows as the figure's question requires.
 
 | Evidence unit | Typical CNS panel pairing | Starting panel aspect & allocation |
 |---|---|---|

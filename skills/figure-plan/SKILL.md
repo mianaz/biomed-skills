@@ -1,6 +1,6 @@
 ---
 name: figure-plan
-description: Plan biomedical figure storyboards and panel inventories, assemble requested manuscript figures as editable PowerPoint decks, or review an existing whole-figure layout. Use for 文章配图规划、主图附图排版、Figure布局设计 and figure assembly. Planning-only requests finish with the plan. Route scientific-story selection to paper-framing, individual data plots to scientific-plotting and mechanism panels to scientific-visual-explainer.
+description: Plan or assemble whole biomedical manuscript figures from data, results or a reference paper. Use for publication figure checklists, atlas figure sets, subpanel inventories, 主图和补图规划、按原文组图、整版图排版 and layout review. Deliver the requested plan or editable PowerPoint assembly. Use scientific-plotting for individual data plots.
 ---
 
 # Figure Plan
@@ -49,6 +49,19 @@ Propose an explicit count of main and supplemental figures with a reason for eac
   multi-panel pairing archetypes or aspect-ratio priors from the 500-panel CNS corpus.
 - Use [the plan template](assets/figure-plan-template.md) to record each figure's
   claim, role, panel sequence, main/supplement decision and linked supporting figure.
+
+For each whole figure, inventory the distinct comparisons, controls and validation
+results relevant to its claim before assigning letters or choosing rows. When
+following a reference figure, inspect its panels and legend in reading order.
+Map each relevant reference panel to an available result, a named gap or a reason
+to omit it. When no reference is supplied, use a matching suite template or
+published figure when available. Keep the requested scope for a single-panel edit.
+
+Derive the lettered panel count from this inventory. Combine repeated views of
+the same result as facets when they support one comparison. Preserve independent
+evidence even when it needs another row. Record where each distinct result appears
+in main or supplement, or why it was merged or omitted. Identify evidence still
+needed for the claim separately from panels supported by available data.
 
 **Done:** the plan states both counts, one argument per figure, and how the
 sequence supports the central discovery within known journal limits.

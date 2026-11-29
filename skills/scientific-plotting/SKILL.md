@@ -1,6 +1,6 @@
 ---
 name: scientific-plotting
-description: Choose and draw biomedical data figures, or repair existing figures, with editable sources and final-size visual checks. Match the scientific question and study design to a plot type and a published, R or Prism template. Prefer R with tidyplots or ggplot2/cowplot, ComplexHeatmap for heatmaps, and native Prism when requested. Use for scientific plotting, chart selection, publication figures, figure audits, interactive figure tuning, statistical annotations, effective font size and export/DPI checks, 科研绘图、图型选择和图表检查。
+description: Choose and draw biomedical data figures, or repair existing figures, with editable sources and final-size visual checks. Match the scientific question and study design to a plot type and a published, R or Prism template. Prefer R with tidyplots or ggplot2/cowplot, ComplexHeatmap for heatmaps, and native Prism when requested. Use for scientific plotting, chart selection, publication figures, figure audits, interactive figure tuning, statistical annotations, effective font size and export/DPI checks, 做单图、重做图、复刻原文单图、科研绘图、图型选择和图表检查。
 ---
 
 # Scientific Plotting

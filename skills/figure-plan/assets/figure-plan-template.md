@@ -23,6 +23,12 @@ export paths apply when assembling or reviewing actual artwork.
 
 ## Panel inventory
 
+For a whole figure, reconcile the source results and any reference panels before
+assigning letters. Report the resulting lettered panel count for each figure.
+
+| Result or reference figure/panel | Available evidence or gap | Destination panel or reason for merging or omitting |
+|---|---|---|
+
 | Evidence group | Member panel IDs in reading order | Relationship / inference | Required adjacency or matched scale | Consequence if removed |
 |---|---|---|---|---|
 
