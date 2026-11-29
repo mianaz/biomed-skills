@@ -76329,6 +76329,281 @@
       ],
       "analysis": "Display supplied values or upstream results; run new analyses in the shared plotting workflow.",
       "input_note": "Read the input guide and method record."
+    },
+    {
+      "key": "cns-author-20261025/SEG-F2",
+      "library": "cns-author-20261025",
+      "panel": "SEG-F2",
+      "directory": "panels/SEG-F2",
+      "journal": "Nature Methods",
+      "doi": "10.1038/s41592-026-03272-x",
+      "figure": "2",
+      "source_panel": "",
+      "chart": "Segmentation benchmark score matrix with per-dataset metric ranks.",
+      "task": "matrix",
+      "omit_panel_letter": true,
+      "labels": [],
+      "method": "Segmentation benchmark score matrix with per-dataset metric ranks.",
+      "designs": [
+        "independent",
+        "unspecified"
+      ],
+      "design_basis": "Segmentation benchmark score matrix with per-dataset metric ranks.",
+      "design_sources": [],
+      "inputs": [
+        {
+          "file": "metrics.csv",
+          "columns": [
+            "dataset",
+            "method",
+            "metric",
+            "score"
+          ],
+          "row_unit": "Dataset, segmentation method and metric"
+        },
+        {
+          "file": "overall.csv",
+          "columns": [
+            "dataset",
+            "method",
+            "overall",
+            "rank"
+          ],
+          "row_unit": "Dataset and segmentation method"
+        },
+        {
+          "file": "families.csv",
+          "columns": [
+            "metric",
+            "family",
+            "color"
+          ],
+          "row_unit": "Metric family and color"
+        }
+      ],
+      "languages": [
+        "R",
+        "python"
+      ],
+      "review": {
+        "visually_reviewed": true,
+        "style_reviewed": true,
+        "code_second_reviewed": true,
+        "data_replacement_passed": true,
+        "accepted": true
+      },
+      "status": "reviewed",
+      "automatic_candidate": true,
+      "example_basis": "Author-published numerical inputs.",
+      "author_code": [
+        {
+          "url": "https://github.com/TranslationalBioinformaticsUnit/Benchmarking-SegmentationMethods-ST/blob/c3bec9585b3f13c542cca40b74c6955e6851d915/Evaluation/F2_plot_generation.py",
+          "commit": "c3bec9585b3f13c542cca40b74c6955e6851d915",
+          "path": "Figure 2 plotting script",
+          "panel_match_status": "panel-mapped"
+        }
+      ],
+      "analysis": "Display supplied values or upstream results; run new analyses in the shared plotting workflow.",
+      "input_note": "The seven displayed datasets and metric families match the author script. Replace metrics.csv (dataset, method, metric, score) and overall.csv (dataset, method, overall, rank). Scores are normalized upstream to 0–1. Overall and rank come directly from the source workbook; arithmetic averaging of the visible metrics can give different results. Supply new overall scores and ranks for new methods. Families.csv optionally specifies metric order, family and color. Unlisted metrics receive a fallback color. Empty scores display a dash. The three largest scores within each dataset and metric are numbered; ties follow overall rank and input order. Category names, dot area, panel height and labels follow the inputs. The figure uses a family legend in place of the original colored column headers.",
+      "source_evidence": {
+        "source_data_verified": true,
+        "author_code_verified": true,
+        "source_data": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-026-03272-x/MediaObjects/41592_2026_3272_MOESM4_ESM.xlsx",
+            "label": "Source Data Fig. 2"
+          }
+        ],
+        "author_code": [
+          {
+            "url": "https://github.com/TranslationalBioinformaticsUnit/Benchmarking-SegmentationMethods-ST/blob/c3bec9585b3f13c542cca40b74c6955e6851d915/Evaluation/F2_plot_generation.py",
+            "commit": "c3bec9585b3f13c542cca40b74c6955e6851d915",
+            "path": "Figure 2 plotting script",
+            "panel_match_status": "panel-mapped"
+          }
+        ]
+      },
+      "download_url": "https://bioinfospace.com/daily-figure-editions/20261129/SEG-F2/plot-files.zip"
+    },
+    {
+      "key": "cns-author-20261025/GENESIS-F1-d",
+      "library": "cns-author-20261025",
+      "panel": "GENESIS-F1-d",
+      "directory": "panels/GENESIS-F1-d",
+      "journal": "bioRxiv",
+      "doi": "10.64898/2026.10.30.763081",
+      "figure": "1",
+      "source_panel": "d",
+      "chart": "Reproducibility curves across cell counts with paired condition means and SEM.",
+      "task": "prediction",
+      "omit_panel_letter": true,
+      "labels": [],
+      "method": "Reproducibility curves across cell counts with paired condition means and SEM.",
+      "designs": [
+        "paired",
+        "unspecified"
+      ],
+      "design_basis": "Reproducibility curves across cell counts with paired condition means and SEM.",
+      "design_sources": [],
+      "inputs": [
+        {
+          "file": "axes.csv",
+          "columns": [
+            "metric",
+            "scale",
+            "lower",
+            "upper",
+            "direction"
+          ],
+          "row_unit": "Metric display configuration"
+        },
+        {
+          "file": "data.csv",
+          "columns": [
+            "condition",
+            "metric",
+            "n_cells",
+            "strategy",
+            "value"
+          ],
+          "row_unit": "One condition, metric, sample size and strategy"
+        },
+        {
+          "file": "palette.csv",
+          "columns": [
+            "name",
+            "color"
+          ],
+          "row_unit": "Strategy and color"
+        }
+      ],
+      "languages": [
+        "R",
+        "python"
+      ],
+      "review": {
+        "visually_reviewed": true,
+        "style_reviewed": true,
+        "code_second_reviewed": true,
+        "data_replacement_passed": true,
+        "accepted": true
+      },
+      "status": "reviewed",
+      "automatic_candidate": true,
+      "example_basis": "Author-published numerical inputs.",
+      "author_code": [
+        {
+          "url": "https://github.com/rickconci/GENESIS/blob/27b29d1876e5b492d5495510d007d4ba077bce26/scripts/figures/figure1/draw/main/draw.py#L83-L145",
+          "commit": "27b29d1876e5b492d5495510d007d4ba077bce26",
+          "path": "Figure 1d drawing function",
+          "panel_match_status": "panel-mapped"
+        }
+      ],
+      "analysis": "Display supplied values or upstream results; run new analyses in the shared plotting workflow.",
+      "input_note": "Replace data.csv. Each row is one condition × metric × cell count × strategy, with value averaged across draws within condition. The example starts with 24,000 draw-level rows; undefined overlap for draws with zero reference DEGs is set to zero by the authors. Each condition has equal weight. At a given metric and cell count, both strategies (all strategies in a replacement) must have finite values for that condition. Lines show the mean and shading shows ±1 SEM across complete conditions. One condition has no estimable SEM. Cells per arm use log2 spacing. Optional axes.csv sets metric order, y scale, display range and direction; new metrics default to linear, and new measurements can extend the display limits. The lower ribbon on log axes has a positive display floor. Optional palette.csv controls strategy colors. See condition-key.csv for the public study condition mapping.",
+      "source_evidence": {
+        "source_data_verified": true,
+        "author_code_verified": true,
+        "source_data": [
+          {
+            "url": "https://github.com/rickconci/GENESIS/blob/27b29d1876e5b492d5495510d007d4ba077bce26/core_deliverables/data/figure1/main/reps.parquet",
+            "label": "reps.parquet"
+          }
+        ],
+        "author_code": [
+          {
+            "url": "https://github.com/rickconci/GENESIS/blob/27b29d1876e5b492d5495510d007d4ba077bce26/scripts/figures/figure1/draw/main/draw.py#L83-L145",
+            "commit": "27b29d1876e5b492d5495510d007d4ba077bce26",
+            "path": "Figure 1d drawing function",
+            "panel_match_status": "panel-mapped"
+          }
+        ]
+      },
+      "download_url": "https://bioinfospace.com/daily-figure-editions/20261129/GENESIS-F1-d/plot-files.zip"
+    },
+    {
+      "key": "cns-author-20261025/NICHE-F4-j",
+      "library": "cns-author-20261025",
+      "panel": "NICHE-F4-j",
+      "directory": "panels/NICHE-F4-j",
+      "journal": "Nature",
+      "doi": "10.1038/s41586-026-10157-8",
+      "figure": "4",
+      "source_panel": "j",
+      "chart": "Independent animal measurements with mean, SEM and one-sided rank-sum comparisons.",
+      "task": "group-comparison",
+      "omit_panel_letter": true,
+      "labels": [],
+      "method": "Independent animal measurements with mean, SEM and one-sided rank-sum comparisons.",
+      "designs": [
+        "independent",
+        "unspecified"
+      ],
+      "design_basis": "Independent animal measurements with mean, SEM and one-sided rank-sum comparisons.",
+      "design_sources": [],
+      "inputs": [
+        {
+          "file": "axis.csv",
+          "columns": [
+            "label"
+          ],
+          "row_unit": "Axis label and units"
+        },
+        {
+          "file": "data.csv",
+          "columns": [
+            "experiment",
+            "role",
+            "condition",
+            "animal",
+            "value"
+          ],
+          "row_unit": "One animal in a treatment arm"
+        }
+      ],
+      "languages": [
+        "R",
+        "python"
+      ],
+      "review": {
+        "visually_reviewed": true,
+        "style_reviewed": true,
+        "code_second_reviewed": true,
+        "data_replacement_passed": true,
+        "accepted": true
+      },
+      "status": "reviewed",
+      "automatic_candidate": true,
+      "example_basis": "Author-published numerical inputs.",
+      "author_code": [
+        {
+          "url": "https://github.com/AlcoleaLab/Skrupskelyte_2026/tree/96fb460d822a5a31bc75efda777c0be59aa5a244",
+          "commit": "96fb460d822a5a31bc75efda777c0be59aa5a244",
+          "path": "Study repository (single-cell analyses; figure 4j plotting code unavailable)",
+          "panel_match_status": "study-level"
+        }
+      ],
+      "analysis": "Display supplied values or upstream results; run new analyses in the shared plotting workflow.",
+      "input_note": "The workbook and figure legend provide the numerical observations and analysis method for panel j. The study repository documents other analyses. Replace data.csv with independent animals (one row per experiment, role and animal). Each experiment contains one control and one treated condition; use a distinct animal within each arm. Repeated column labels in the source workbook are arm-local, not paired IDs. The ordinate is a nonnegative density; put its unit in axis.csv. Points are animals. Black marks show mean ± SEM. Tests are unadjusted, one-sided Mann–Whitney U (control greater than treated, prespecified in the source). For up to 50 pooled observations without ties the exact distribution is used; otherwise a tie- and continuity-corrected normal approximation is used. Verify the hypothesis for any new design. Reductions are 100 × (1 − treated mean/control mean). Public rounded source values give 44.49% for GFT versus 44.51% on the original graphic, and 62.72% for FUD. Original crop courtesy of the authors under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.",
+      "source_evidence": {
+        "source_data_verified": true,
+        "author_code_verified": false,
+        "source_data": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10157-8/MediaObjects/41586_2026_10157_MOESM5_ESM.xlsx",
+            "label": "Source Data, Fig 4j"
+          }
+        ],
+        "author_code": [
+          {
+            "url": "https://github.com/AlcoleaLab/Skrupskelyte_2026/tree/96fb460d822a5a31bc75efda777c0be59aa5a244",
+            "commit": "96fb460d822a5a31bc75efda777c0be59aa5a244",
+            "path": "Study repository (single-cell analyses; figure 4j plotting code unavailable)",
+            "panel_match_status": "study-level"
+          }
+        ]
+      },
+      "download_url": "https://bioinfospace.com/daily-figure-editions/20261129/NICHE-F4-j/plot-files.zip"
     }
   ]
 }
