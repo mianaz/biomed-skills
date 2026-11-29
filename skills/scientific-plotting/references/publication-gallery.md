@@ -100,6 +100,12 @@ python3 scripts/publication_gallery.py register \
 
 This saves only a local path in `~/.config/biomed-skills/publication-gallery.json`.
 Alternatively pass `--library /path/to/panel-library` to `recommend` or `stage`.
+
+For a panel with a verified replacement edition, staging selects its tested code
+and matching inputs. Read the staged input guide before replacing the example.
+Pass your analysis directory and a separate output directory to the script.
+The review record identifies which replacement inputs were exercised.
+
 The package contains no original crops, estimated numerical tables or private paths.
 If the library is unavailable, show metadata candidates and state that the source
 previews and adapter files are unavailable. Use a connected library or the standard

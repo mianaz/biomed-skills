@@ -2,6 +2,7 @@
 """Index local publication panels, find suitable encodings, and copy a template."""
 import argparse
 import base64
+import hashlib
 import html
 import json
 import re
@@ -244,22 +245,50 @@ def write_preview(result, paths, destination):
     destination.write_text(page)
 
 
+def replacement_source(folder, record, language):
+    edition = folder / 'replacement'
+    report = read_json(edition / 'replacement-review.json')
+    if not edition.exists():
+        return folder
+    if not isinstance(report, dict):
+        raise ValueError('Replacement template has no replay record.')
+    script = 'adapt.R' if language == 'R' else 'adapt.py'
+    required = [edition / language / script, edition / 'method.json',
+                edition / 'adapt-data' / 'README.md', edition / 'adapt-data' / 'schema.json']
+    data = [path for path in (edition / 'adapt-data').rglob('*') if path.is_file()]
+    observed = report.get('sha256', {})
+    for path in set(required + data):
+        if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != observed.get(path.relative_to(edition).as_posix()):
+            raise ValueError('Replacement template files changed after verification.')
+    expected_inputs = {name for name in observed if name.startswith('adapt-data/')}
+    if (expected_inputs != {path.relative_to(edition).as_posix() for path in data}
+            or report.get('key') != record['key']
+            or report.get('download_replay', {}).get(language) != 'pass'):
+        raise ValueError('Replacement template input or replay record is incomplete.')
+    return edition
+
+
 def stage(record, root, destination, language):
     folder = panel_folder(record, {record['library']: root})
     if record['status'] != 'reviewed' or not all(review_status(folder).values()):
         raise ValueError('Current panel review is incomplete; use it as a reference only.')
+    source = replacement_source(folder, record, language)
     script = 'adapt.R' if language == 'R' else 'adapt.py'
-    if not (folder / language / script).is_file():
+    if not (source / language / script).is_file():
         raise ValueError('Selected language source is unavailable.')
     destination.mkdir(parents=True, exist_ok=False)
-    shutil.copytree(folder / 'adapt-data', destination / 'adapt-data')
+    shutil.copytree(source / 'adapt-data', destination / 'adapt-data')
     (destination / language).mkdir()
-    shutil.copy2(folder / language / script, destination / language / script)
+    shutil.copy2(source / language / script, destination / language / script)
     context = read_json(folder / 'context.json', {})
     reference = folder / context.get('source_reference_file', 'original.png')
     if reference.exists():
         shutil.copy2(reference, destination / 'original.png')
-    shutil.copy2(folder / 'method.json', destination / 'method.json')
+    shutil.copy2(source / 'method.json', destination / 'method.json')
+    if source != folder:
+        shutil.copy2(source / 'replacement-review.json', destination / 'replacement-review.json')
+        shutil.copy2(source / 'adapt-data' / 'README.md', destination / 'input-guide.md')
+        record = {**record, 'replacement_input_guide': 'input-guide.md'}
     (destination / 'template.json').write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n')
     (destination / 'USE.md').write_text(
         f"# {record['key']}\n\nSource: https://doi.org/{record['doi']} (figure {record['figure']}, panel {record['source_panel']}).\n\n"
