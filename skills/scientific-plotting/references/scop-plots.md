@@ -47,6 +47,11 @@ scop's first arg is `srt`; verify any unfamiliar arg with `?scop::CellDimPlot`.
 
 ## UMAP or embedding by group
 
+Use this recipe by default even for a request that says only “画 UMAP”.
+Reuse the project embedding and approved script. Keep both labeled corner axes
+visible in the exported figure. Set the axis labels through CellDimPlot and keep
+the native theme through export. Enable contours only when requested.
+
 ```r
 library(scop)
 
@@ -56,6 +61,8 @@ p <- scop::CellDimPlot(
   reduction = "umap",
   label = length(unique(seu$cell_type)) <= 12,
   theme_use = "theme_blank",
+  theme_args = list(add_coord = TRUE),
+  xlab = "UMAP 1", ylab = "UMAP 2",
   pt.size = 0.2
 )
 ```

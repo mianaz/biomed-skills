@@ -8,7 +8,7 @@ interpretation.
 
 | Figure | R-first implementation | Method-native carve-out |
 |---|---|---|
-| UMAP/t-SNE/PCA groups | Seurat or `scop`; custom layers with `ggplot2` | Scanpy embedding plot |
+| UMAP/t-SNE/PCA groups | [scop::CellDimPlot with corner axes](scop-plots.md) | Scanpy embedding plot |
 | Feature/module score map | Seurat/`scop` with fixed limits | Scanpy or model-native feature plot |
 | Marker dot/violin plot | Seurat/`scop`, or `ggplot2` from a tidy summary | Python object-native plot if values are exported |
 | Group/matrix heatmap | `ComplexHeatmap`, `pheatmap`, or tidy tiles | Native matrix plot when transformation is exposed |

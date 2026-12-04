@@ -22,8 +22,7 @@ chart from generic defaults when a compatible reviewed template is available.
 Record the template ID/path and the few material changes in the figure notes.
 A selected original, recovered source and reviewed adaptation are distinct states;
 retain the catalog's actual review status. If no compatible reviewed source is
-available, state that specific gap briefly and use the closest suitable source or
-a minimal new plot. Do not block completion or relabel an unreviewed plot as approved.
+available, state that specific gap briefly and use the closest suitable source from the package tutorial or a published implementation. Do not block completion or relabel an unreviewed plot as approved.
 
 ## Prefer native controls and data-driven layout
 

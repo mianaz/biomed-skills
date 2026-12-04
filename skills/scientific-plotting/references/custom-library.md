@@ -1,7 +1,7 @@
 # Personal plot libraries
 
 Use the user's selected original figure, actual plotting code and input data as
-an optional local reference. Keep private project code, figures and selection
+the first local reference when selecting a template. Keep private project code, figures and selection
 records outside the distributed skill. Reuse the existing library location.
 
 Read the original export and code together. Identify its data transformation,

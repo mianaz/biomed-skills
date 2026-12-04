@@ -1,6 +1,6 @@
 ---
 name: scientific-plotting
-description: Choose and draw biomedical data figures, or repair existing figures, with editable sources and final-size visual checks. Match the scientific question and study design to a plot type and a published, R or Prism template. Prefer R with tidyplots or ggplot2/cowplot, ComplexHeatmap for heatmaps, and native Prism when requested. Use for scientific plotting, chart selection, publication figures, figure audits, interactive figure tuning, statistical annotations, effective font size and export/DPI checks, 做单图、重做图、复刻原文单图、科研绘图、图型选择和图表检查。
+description: Use whenever an analysis produces a data panel, including UMAP, volcano and CellChat comparisons without an explicit style request. Reuse the approved project template. Choose and draw biomedical data figures, or repair existing figures, with editable sources and final-size visual checks. Match the scientific question and study design to a plot type and a published, R or Prism template. Prefer R with tidyplots or ggplot2/cowplot, ComplexHeatmap for heatmaps, and native Prism when requested. Use for scientific plotting, chart selection, publication figures, figure audits, interactive figure tuning, statistical annotations, effective font size and export/DPI checks, 做单图、重做图、复刻原文单图、科研绘图、图型选择和图表检查。
 ---
 
 # Scientific Plotting
@@ -8,6 +8,27 @@ description: Choose and draw biomedical data figures, or repair existing figures
 Read [shared principles](../biomed-shared/core-principles.md).
 Deliver a figure that makes the biological comparison clear, with reusable source
 and checks at its intended viewing size.
+
+## Defaults for every data panel
+
+Show the requested quantity for each requested condition on comparable scales.
+Use established method outputs. Only compute a secondary contrast, score, ranking
+or custom difference when explicitly requested. A requested differential analysis
+uses the method's documented comparison. Preserve the existing analysis for restyling.
+
+Start with the explicitly selected source or the matching figure from the team's
+final manuscript and its plotting script. Search the project and personal gallery
+before writing plotting code. For volcano plots check the Pygo2 and drug-screen
+figures. Reuse the compatible source's layers, dimensions, typography and named
+palette. If none fits, adapt a documented package example or a published panel
+with source code. Record the source and adaptations in the existing figure notes.
+
+For UMAP use the [scop recipe](references/scop-plots.md). For CellChat use its
+native per-condition network plots and follow sc-cellchat. Export each requested
+panel separately. Assemble or letter panels only on request. Use native legends,
+scales, guides and titles (e.g. `labs()`). Omit decorative titles, subtitles and
+footnotes. Apply the shared display labels and inspect the exported panel at its
+actual placement size, including guides, axes, colors and clipping.
 
 ## 1. Set the scope
 
