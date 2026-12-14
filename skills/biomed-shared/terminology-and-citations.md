@@ -8,7 +8,12 @@ edit needs a check of the affected terms and dependent statements.
 Use correct punctuation, superscripts and subscripts. Follow species-specific
 gene nomenclature and italicize complete gene symbols; keep protein names upright.
 Follow the journal or supplied template for emphasis, panel labels and numbering.
-Otherwise preserve the manuscript's consistent style.
+Unless otherwise specified, bold the entire in-text reference to a main or
+supplementary figure or table, including panel letters and ranges (for example,
+**Fig. 2a–c** and **Supplementary Table 1**). In Word, use native lowercase
+alphabetical numbering for panel descriptions in multi-panel figure legends.
+Restart at **a** for each figure and check the labels against the artwork after
+reordering.
 
 ## Final checks within the requested scope
 
