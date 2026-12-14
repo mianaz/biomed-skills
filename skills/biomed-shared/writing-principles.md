@@ -19,8 +19,8 @@ When choosing writing examples, prioritize high-quality papers on comparable stu
 4. **Deliver useful prose.** Return the requested text first. Add concise author
    notes only for consequential changes, unresolved facts or decisions.
 
-Use task-specific links for section structure and examples. For scientific
-notation, references or citation handling, read
+Use task-specific links for section structure and examples. For manuscript
+formatting checks, final review, scientific notation or citations, read
 [terminology and citations](terminology-and-citations.md). For complete manuscript
 document exports, read [manuscript formatting](manuscript-format.md). The active
 writing or polishing entry defines when a separate logic review is needed.
