@@ -2,6 +2,8 @@
 
 Use for biomedical prose, with the shared principles and the requested edit scope.
 
+When choosing writing examples, prioritize high-quality papers on comparable studies.
+
 1. **Lead with the scientific contribution.** Develop the strongest biological
    story supported by the findings: what is surprising, what understanding changes
    and why it matters. Check for underselling as deliberately as for overstatement.
