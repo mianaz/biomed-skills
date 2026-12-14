@@ -7,9 +7,25 @@ edit needs a check of the affected terms and dependent statements.
 
 Use correct punctuation, superscripts and subscripts. Follow species-specific
 gene nomenclature and italicize complete gene symbols; keep protein names upright.
-Bold manuscript references to figure panels, supplementary figures, data and
-tables unless the requested format specifies otherwise. Keep citations in sequence
-where feasible.
+Follow the journal or supplied template for emphasis, panel labels and numbering.
+Otherwise preserve the manuscript's consistent style.
+
+## Final checks within the requested scope
+
+- Check abbreviations at first use. Review the abstract and standalone legends
+  independently where required. Verify units, statistical symbols, italics,
+  superscripts and subscripts in the exported document when available.
+- Check the order of first mentions separately for main figures, supplementary
+  figures, main tables and supplementary tables. Allow later references back to
+  earlier items. After reordering, match each panel to its legend and verify
+  every callout against the final files, including ranges and supplement links.
+- For a full revision, use [manuscript consistency](manuscript-consistency.md)
+  to check counts, comparison direction and readout definitions against the
+  source data and analysis. Flag unresolved scientific discrepancies for the author.
+- For formatting or grammar edits, preserve scientific meaning, values and
+  claims. Correct only issues within the requested scope.
+
+## Scientific terminology
 
 Keep scientific referents and technical distinctions stable. Equivalent wording,
 accepted short forms and varied sentence structures can improve natural prose
